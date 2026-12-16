@@ -40,8 +40,7 @@ Data transfers load values via `MOV` and `MOVZX` and store copies in `.bss`. Ari
 ### Screenshots
 ![Memory Result](Документы\screenshots\memory_result.png)
 ![Register Result](Документы\screenshots\register_result.png)
-![Register Result 2](Документы\screenshots\register_result2.png)
-![Memory and Register Results](Документы\screenshots\memory%20and%20register%20results.png)
+![Register Result2](Документы\screenshots\register_result2.png)
 
 ## E. Instructions to Assemble and Run
 1. Open `src/numeric_inspector.asm` in **SASM**.
