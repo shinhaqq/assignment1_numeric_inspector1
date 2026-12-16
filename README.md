@@ -40,7 +40,7 @@ Data transfers load values via `MOV` and `MOVZX` and store copies in `.bss`. Ari
 ### Screenshots
 ![Memory Result](https://github.com/shinhaqq/assignment1_numeric_inspector1/blob/main/memory_result.png?raw=true)
 ![Register Result](https://github.com/shinhaqq/assignment1_numeric_inspector1/blob/main/register_result.png?raw=true)
-![Register Result2](Документы\screenshots\register_result2.png)
+![Register Result2](https://github.com/shinhaqq/assignment1_numeric_inspector1/blob/main/register_result2.png?raw=true)
 
 ## E. Instructions to Assemble and Run
 1. Open `src/numeric_inspector.asm` in **SASM**.
