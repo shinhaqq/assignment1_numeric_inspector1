@@ -38,7 +38,7 @@ Data transfers load values via `MOV` and `MOVZX` and store copies in `.bss`. Ari
 | Signed Addition (`signed_result`) | `ADD` (`-37 + 8`) | `-29` (`0xFFFFFFFFFFFFFFE3`) | `-29` |
 
 ### Screenshots
-![Memory Result](Документы\screenshots\memory_result.png)
+![Memory Result](https://github.com/shinhaqq/assignment1_numeric_inspector1/blob/main/memory_result.png?raw=true)
 ![Register Result](Документы\screenshots\register_result.png)
 ![Register Result2](Документы\screenshots\register_result2.png)
 
