@@ -1,0 +1,25 @@
+# Compiled object and executable artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.elf
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.so
+*.dylib
+
+# SASM temporary / build files
+program.asm
+program.o
+program.exe
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
